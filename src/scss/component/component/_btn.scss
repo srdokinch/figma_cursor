@@ -1,0 +1,41 @@
+@use '../../global' as g;
+@use '../../global/mixin' as m;
+
+.c-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 200px;
+  height: 56px;
+  padding: 0 24px;
+  border-radius: 50px;
+  background: g.$gradient-btn;
+  font-family: g.$font-en;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  color: g.$color-white;
+  transition: opacity 0.3s;
+
+  @include m.mq(md) {
+    min-width: 220px;
+  }
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+.c-btn-outline {
+  background: transparent;
+  border: 1px solid g.$color-white;
+  letter-spacing: 0.05em;
+}
+
+.c-btn-icon {
+  flex-shrink: 0;
+  width: 9px;
+  height: auto;
+}

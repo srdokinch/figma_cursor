@@ -1,0 +1,86 @@
+@use '../../global' as g;
+@use '../../global/mixin' as m;
+
+.l-footer {
+  position: relative;
+  background-color: g.$color-footer-bg;
+}
+
+.l-footer-inner {
+  position: relative;
+  margin: 0 auto;
+  max-width: g.$container-width;
+  padding: 40px g.$container-padding-sp 30px;
+
+  @include m.mq(lg) {
+    padding: 60px g.$container-padding-pc 40px;
+  }
+}
+
+.l-footer-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 20px;
+  margin-bottom: 24px;
+
+  @include m.mq(md) {
+    gap: 20px;
+  }
+}
+
+.l-footer-nav-item {
+  a {
+    font-family: g.$font-en;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    line-height: 1.8;
+    color: g.$color-white;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+
+.l-footer-copy {
+  display: block;
+  font-family: g.$font-en;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.8;
+  text-align: center;
+  color: g.$color-footer-text;
+}
+
+.l-footer-pagetop {
+  position: absolute;
+  right: g.$container-padding-sp;
+  bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: g.$color-white;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.3s;
+
+  @include m.mq(lg) {
+    right: g.$container-padding-pc;
+    bottom: 40px;
+  }
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.l-footer-pagetop-icon {
+  width: 12px;
+  height: auto;
+}

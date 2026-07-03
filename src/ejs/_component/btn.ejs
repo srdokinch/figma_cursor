@@ -1,0 +1,14 @@
+<% const btnText = typeof text !== 'undefined' ? text : 'MORE'; %>
+<% const btnHref = typeof href !== 'undefined' ? href : '#'; %>
+<% const btnModifier = typeof modifier !== 'undefined' ? modifier : ''; %>
+<a href="<%= btnHref %>" class="c-btn<%= btnModifier ? ' c-btn-' + btnModifier : '' %>">
+  <span class="c-btn-text"><%= btnText %></span>
+  <img
+    class="c-btn-icon"
+    src="img/top/icon-caret-right.svg"
+    alt=""
+    width="9"
+    height="20"
+    decoding="async"
+  >
+</a>

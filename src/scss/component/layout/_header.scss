@@ -1,0 +1,125 @@
+@use '../../global' as g;
+@use '../../global/mixin' as m;
+
+.l-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+}
+
+.l-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: g.$container-width;
+  padding: 20px g.$container-padding-sp;
+
+  @include m.mq(lg) {
+    padding: 30px g.$container-padding-pc;
+  }
+}
+
+.l-header-logo-link {
+  display: block;
+  line-height: 0;
+}
+
+.l-header-logo-img {
+  width: 120px;
+  height: auto;
+
+  @include m.mq(md) {
+    width: 161px;
+  }
+}
+
+.l-header-menuBtn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+
+  @include m.mq(lg) {
+    display: none;
+  }
+}
+
+.l-header-menuBtn-line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: g.$color-white;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.l-header-top .l-header-menuBtn.is-open .l-header-menuBtn-line:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.l-header-top .l-header-menuBtn.is-open .l-header-menuBtn-line:nth-child(2) {
+  opacity: 0;
+}
+
+.l-header-top .l-header-menuBtn.is-open .l-header-menuBtn-line:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+.l-header-nav {
+  @media (max-width: #{g.$breakpoint-lg - 1px}) {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100vh;
+    padding: 80px 30px 30px;
+    background-color: rgba(g.$color-primary, 0.95);
+    transform: translateX(100%);
+    transition: transform 0.3s;
+
+    &.is-open {
+      transform: translateX(0);
+    }
+  }
+}
+
+.l-header-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @include m.mq(lg) {
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+  }
+}
+
+.l-header-nav-item {
+  a {
+    font-family: g.$font-en;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    line-height: 1.8;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+
+.l-header-top {
+  .l-header-nav-item a {
+    color: g.$color-white;
+  }
+}

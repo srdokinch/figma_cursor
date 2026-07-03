@@ -1,0 +1,20 @@
+@use '../../global' as g;
+@use '../../global/mixin' as m;
+
+.l-container {
+  margin: 0 auto;
+  max-width: g.$container-width;
+  padding-left: g.$container-padding-sp;
+  padding-right: g.$container-padding-sp;
+
+  @include m.mq(lg) {
+    padding-left: g.$container-padding-pc;
+    padding-right: g.$container-padding-pc;
+  }
+}
+
+.l-main {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}

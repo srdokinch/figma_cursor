@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PON DESIGN | Webデザイン・制作</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <%- include('ejs/_component/header') %>
+
+  <main class="l-main">
+    <section class="p-topHero" aria-label="メインビジュアル">
+      <div class="p-topHero-bg">
+        <img
+          class="p-topHero-bg-img"
+          src="img/top/hero.webp"
+          alt=""
+          width="1920"
+          height="1000"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </div>
+      <div class="p-topHero-inner">
+        <h1 class="p-topHero-title">WEB DESIGN SPECIALIST</h1>
+        <p class="p-topHero-lead">お客様の夢を叶えるWebサイトを制作</p>
+        <div class="p-topHero-btn">
+          <%- include('ejs/_component/btn', { text: 'CONTACT', href: '#contact', modifier: 'outline' }) %>
+        </div>
+      </div>
+      <div class="p-topHero-scroll" aria-hidden="true">
+        <span class="p-topHero-scroll-text">SCROLL</span>
+        <span class="p-topHero-scroll-line"></span>
+      </div>
+    </section>
+
+    <section class="p-topNews" id="news" aria-labelledby="news-title">
+      <div class="l-container p-topNews-inner">
+        <header class="p-topNews-header">
+          <h2 class="p-topNews-title" id="news-title">NEWS</h2>
+          <p class="p-topNews-subtitle">お知らせ</p>
+        </header>
+        <ul class="p-topNews-list">
+          <li class="p-topNews-item">
+            <time class="p-topNews-date" datetime="2030-02-01">2030.02.01</time>
+            <span class="p-topNews-label">お知らせ</span>
+            <a href="#" class="p-topNews-link">Webデザインニュースサイト「ウェブマガジン」に取材いただきました</a>
+          </li>
+          <li class="p-topNews-item">
+            <time class="p-topNews-date" datetime="2030-01-25">2030.01.25</time>
+            <span class="p-topNews-label">制作実績</span>
+            <a href="#" class="p-topNews-link">Smoothiesta様のWebサイトを制作いたしました</a>
+          </li>
+          <li class="p-topNews-item">
+            <time class="p-topNews-date" datetime="2030-01-20">2030.01.20</time>
+            <span class="p-topNews-label">採用</span>
+            <a href="#" class="p-topNews-link">Webデザイナーを１名募集中です！</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="p-topService" id="service" aria-labelledby="service-title">
+      <div class="l-container">
+        <div class="p-topService-header">
+          <%- include('ejs/_component/sectionTitle', { en: 'SERVICE', ja: '事業内容', id: 'service-title' }) %>
+        </div>
+        <ul class="p-topService-list">
+          <li class="p-topService-item">
+            <article class="p-topService-card">
+              <div class="p-topService-card-imgWrap">
+                <img
+                  class="p-topService-card-img"
+                  src="img/top/service-web-3055c7.webp"
+                  alt="Webサイト制作のイメージ"
+                  width="700"
+                  height="440"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <h3 class="p-topService-card-title">Webサイト制作</h3>
+              <p class="p-topService-card-text">新規サイトの制作はもちろんサイトリニューアルやランディングページの制作も可能です。</p>
+            </article>
+          </li>
+          <li class="p-topService-item">
+            <article class="p-topService-card">
+              <div class="p-topService-card-imgWrap">
+                <img
+                  class="p-topService-card-img"
+                  src="img/top/service-operation-2ec0b2.webp"
+                  alt="Webサイト運用のイメージ"
+                  width="700"
+                  height="440"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <h3 class="p-topService-card-title">Webサイト運用</h3>
+              <p class="p-topService-card-text">サイトの更新作業や独自のアクセス解析に基づいたサイト改善のご提案をいたします。</p>
+            </article>
+          </li>
+          <li class="p-topService-item">
+            <article class="p-topService-card">
+              <div class="p-topService-card-imgWrap">
+                <img
+                  class="p-topService-card-img"
+                  src="img/top/service-app-1d038f.webp"
+                  alt="アプリ開発のイメージ"
+                  width="700"
+                  height="440"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <h3 class="p-topService-card-title">アプリ開発</h3>
+              <p class="p-topService-card-text">スマートフォンアプリ開発の他、Vue.jsやReactによるWebアプリの開発が可能です。</p>
+            </article>
+          </li>
+        </ul>
+        <div class="p-topService-btn">
+          <%- include('ejs/_component/btn', { href: '#' }) %>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-topWorks" id="works" aria-labelledby="works-title">
+      <div class="p-topWorks-inner">
+        <div class="p-topWorks-sliderWrap">
+          <div class="p-topWorks-slider" data-slider>
+            <div class="p-topWorks-slider-track">
+              <div class="p-topWorks-slide is-active">
+                <img
+                  class="p-topWorks-slide-img"
+                  src="img/top/works-slide.webp"
+                  alt="制作実績のスライド画像"
+                  width="750"
+                  height="510"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+            </div>
+            <button class="p-topWorks-slider-prev" type="button" aria-label="前のスライド" data-slider-prev>
+              <img src="img/top/icon-slider-prev.svg" alt="" width="13" height="21" decoding="async">
+            </button>
+            <button class="p-topWorks-slider-next" type="button" aria-label="次のスライド" data-slider-next>
+              <img src="img/top/icon-slider-next.svg" alt="" width="13" height="21" decoding="async">
+            </button>
+            <div class="p-topWorks-slider-dots" aria-hidden="true">
+              <img src="img/top/icon-slider-bullets.svg" alt="" width="40" height="8" decoding="async">
+            </div>
+          </div>
+        </div>
+        <div class="p-topWorks-content">
+          <div class="p-topWorks-content-inner">
+            <%- include('ejs/_component/sectionTitle', { en: 'WORKS', ja: '制作実績', id: 'works-title' }) %>
+            <p class="p-topWorks-text">様々なジャンルのWebサイト制作が可能です。<br>ご購入やお申込み数の増加などを実現します！</p>
+            <div class="p-topWorks-btn">
+              <%- include('ejs/_component/btn', { href: '#' }) %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-topCompany" id="company" aria-labelledby="company-title">
+      <div class="l-container p-topCompany-inner">
+        <div class="p-topCompany-header">
+          <%- include('ejs/_component/sectionTitle', { en: 'COMPANY', ja: '私たちについて', id: 'company-title' }) %>
+        </div>
+        <div class="p-topCompany-catch">
+          <p class="p-topCompany-catch-text">サイトのゴール = <span class="p-topCompany-catch-highlight">夢を叶えること</span></p>
+        </div>
+        <p class="p-topCompany-text">お客様の夢を叶えること。<br>それがWebサイトのゴールであり、私たちが目指すことです。<br>だからこそちゃんと成果を出すサイトを全力でお作りします。<br>お客様の笑顔を見たい。<br>夢を実現する手助けをさせてください。</p>
+        <div class="p-topCompany-btn">
+          <%- include('ejs/_component/btn', { href: '#' }) %>
+        </div>
+        <div class="p-topCompany-faces" aria-hidden="true">
+          <img class="p-topCompany-face p-topCompany-face-01" src="img/top/company-face-01-13e1dd.webp" alt="" width="210" height="210" loading="lazy" decoding="async">
+          <img class="p-topCompany-face p-topCompany-face-02" src="img/top/company-face-02-65d08e.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+          <img class="p-topCompany-face p-topCompany-face-03" src="img/top/company-face-03.webp" alt="" width="210" height="210" loading="lazy" decoding="async">
+          <img class="p-topCompany-face p-topCompany-face-04" src="img/top/company-face-04-6b4f8f.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="p-topRecruit" id="recruit" aria-labelledby="recruit-title">
+      <div class="p-topRecruit-inner">
+        <div class="p-topRecruit-content">
+          <%- include('ejs/_component/sectionTitle', { en: 'RECRUIT', ja: '採用情報', id: 'recruit-title' }) %>
+          <p class="p-topRecruit-text">私たちと一緒に働きませんか？</p>
+          <div class="p-topRecruit-btn">
+            <%- include('ejs/_component/btn', { href: '#' }) %>
+          </div>
+        </div>
+        <div class="p-topRecruit-imgWrap">
+          <img
+            class="p-topRecruit-img"
+            src="img/top/recruit.webp"
+            alt="採用情報のイメージ"
+            width="750"
+            height="340"
+            loading="lazy"
+            decoding="async"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="p-topContact" id="contact" aria-labelledby="contact-title">
+      <div class="l-container p-topContact-inner">
+        <%- include('ejs/_component/sectionTitle', { en: 'CONTACT', ja: 'お問い合わせ', id: 'contact-title' }) %>
+        <p class="p-topContact-text">Webサイトの制作のご依頼やお見積りなど、お気軽にご相談ください。</p>
+        <div class="p-topContact-btn">
+          <%- include('ejs/_component/btn', { href: '#' }) %>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <%- include('ejs/_component/footer') %>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

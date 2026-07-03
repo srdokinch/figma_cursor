@@ -1,0 +1,128 @@
+@use '../global' as g;
+@use '../global/mixin' as m;
+
+.p-topCompany {
+  position: relative;
+  padding: 80px 0;
+  overflow: hidden;
+
+  @include m.mq(lg) {
+    padding: 120px 0;
+  }
+}
+
+.p-topCompany-inner {
+  position: relative;
+  text-align: center;
+}
+
+.p-topCompany-header {
+  margin-bottom: 32px;
+}
+
+.p-topCompany-catch {
+  margin-bottom: 32px;
+}
+
+.p-topCompany-catch-text {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  color: g.$color-text;
+
+  @include m.mq(md) {
+    font-size: 32px;
+  }
+
+  @include m.mq(lg) {
+    font-size: 40px;
+  }
+}
+
+.p-topCompany-catch-highlight {
+  background: linear-gradient(transparent 70%, g.$color-highlight 70%);
+}
+
+.p-topCompany-text {
+  margin: 0 auto 40px;
+  max-width: 616px;
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  line-height: 1.8;
+  color: g.$color-text;
+}
+
+.p-topCompany-btn {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.p-topCompany-faces {
+  display: none;
+
+  @include m.mq(lg) {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+}
+
+.p-topCompany-face {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.p-topCompany-face-01 {
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 120px;
+
+  @include m.mq(xl) {
+    width: 210px;
+    height: 210px;
+  }
+}
+
+.p-topCompany-face-02 {
+  bottom: 0;
+  left: 10%;
+  width: 100px;
+  height: 100px;
+
+  @include m.mq(xl) {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+.p-topCompany-face-03 {
+  top: 0;
+  right: 0;
+  width: 120px;
+  height: 120px;
+
+  @include m.mq(xl) {
+    width: 210px;
+    height: 210px;
+  }
+}
+
+.p-topCompany-face-04 {
+  bottom: 0;
+  right: 10%;
+  width: 100px;
+  height: 100px;
+
+  @include m.mq(xl) {
+    width: 160px;
+    height: 160px;
+  }
+}

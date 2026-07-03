@@ -1,0 +1,65 @@
+@use '../global' as g;
+@use '../global/mixin' as m;
+
+.p-topService {
+  padding: 60px 0;
+
+  @include m.mq(lg) {
+    padding: 80px 0;
+  }
+}
+
+.p-topService-header {
+  margin-bottom: 40px;
+}
+
+.p-topService-list {
+  display: grid;
+  gap: 40px;
+
+  @include m.mq(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include m.mq(lg) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+}
+
+.p-topService-card-imgWrap {
+  overflow: hidden;
+  margin-bottom: 16px;
+  aspect-ratio: 350 / 220;
+}
+
+.p-topService-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.p-topService-card-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-align: center;
+  color: g.$color-text;
+}
+
+.p-topService-card-text {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  line-height: 1.8;
+  color: g.$color-text;
+}
+
+.p-topService-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}

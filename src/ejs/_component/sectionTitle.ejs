@@ -1,0 +1,7 @@
+<% const enTitle = typeof en !== 'undefined' ? en : ''; %>
+<% const jaTitle = typeof ja !== 'undefined' ? ja : ''; %>
+<% const titleId = typeof id !== 'undefined' ? id : ''; %>
+<div class="c-sectionTitle">
+  <h2 class="c-sectionTitle-en"<% if (titleId) { %> id="<%= titleId %>"<% } %>><%= enTitle %></h2>
+  <p class="c-sectionTitle-ja"><%= jaTitle %></p>
+</div>

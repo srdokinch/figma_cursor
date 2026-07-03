@@ -1,0 +1,43 @@
+@use 'global' as g;
+@use 'component/layout/main';
+@use 'component/layout/header';
+@use 'component/layout/footer';
+@use 'component/component/btn';
+@use 'component/component/sectionTitle';
+@use 'component/utility/utility';
+@use 'page/index';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: g.$font-base;
+  color: g.$color-text;
+  background-color: g.$color-bg;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+}

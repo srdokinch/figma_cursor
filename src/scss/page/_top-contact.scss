@@ -1,0 +1,29 @@
+@use '../global' as g;
+@use '../global/mixin' as m;
+
+.p-topContact {
+  padding: 60px 0;
+  background-color: g.$color-bg-gray;
+
+  @include m.mq(lg) {
+    padding: 80px 0;
+  }
+}
+
+.p-topContact-inner {
+  text-align: center;
+}
+
+.p-topContact-text {
+  margin: 24px 0 32px;
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  line-height: 1.8;
+  color: g.$color-text;
+}
+
+.p-topContact-btn {
+  display: flex;
+  justify-content: center;
+}

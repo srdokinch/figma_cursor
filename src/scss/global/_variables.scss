@@ -1,0 +1,33 @@
+// Colors
+$color-text: #333333;
+$color-bg: #ffffff;
+$color-primary: #391e88;
+$color-border: #e8e8e8;
+$color-bg-gray: #f7f7f7;
+$color-works-bg: #f0f0f0;
+$color-footer-bg: #120e19;
+$color-footer-text: #a798b7;
+$color-label-bg: #e8e8e8;
+$color-highlight: #f5f534;
+$color-white: #ffffff;
+$color-black: #000000;
+
+// Gradients
+$gradient-btn: linear-gradient(270deg, #250d65 0%, #7633a4 100%);
+
+// Typography
+$font-base: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+$font-en: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+
+// Layout
+$container-width: 1300px;
+$container-padding-sp: 20px;
+$container-padding-pc: 70px;
+
+// Border
+$border-1px: 1px solid $color-border;
+
+// Breakpoints
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
